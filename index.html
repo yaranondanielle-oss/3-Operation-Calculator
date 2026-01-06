@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>Welcome to my simple calculator page!</h2>
+    <p id="numbers"></p>
+    <p id="result"></p>
+    <p id="result2"></p>
+    <p id="result3"></p>
+    <p id="result4"></p>
+    <p id="result5"></p>
+    <script>
+        // Step 1: Get two numbers using prompt
+            let num1 = Number(prompt("Enter the first number:"));
+            let num2 = Number(prompt("Enter the second number:"));
+        // Step 2: Perform operations
+            let sum = num1 + num2;
+            let diff = num1 - num2;
+            let prod = num1 * num2;
+            let quo = num1 / num2;
+            let rem = num1 % num2;
+        // Step 3: Display numbers and results using document.write()
+        // Display the numbers
+            document.write("Numbers: " + num1 + " and " + num2);
+            document.write("<br>");
+        // Display the sum, difference, 
+            document.write("Sum: " + sum);
+            document.write("<br>");
+            document.write("Difference: " + diff)
+            document.write("<br>");
+            document.write("Product: " + prod)
+            document.write("<br>");
+            document.write("Quotient: " + quo)
+            document.write("<br>");
+            document.write("Remainder: " + rem)
+            document.write("<br>");
+        // Step 4: Display results using innerHTML
+        // Display the numbers
+            document.getElementById("numbers").innerHTML =
+            "Numbers: " + num1 + " and " + num2 + "<br>";
+        // Display the sum
+            document.getElementById("result").innerHTML =
+            "Sum: " + sum + "<br>";
+            document.getElementById("result2").innerHTML =
+            "Difference: " + diff + "<br>";
+            document.getElementById("result3").innerHTML =
+            "Product: " + prod + "<br>";
+            document.getElementById("result4").innerHTML =
+            "Quotient: " + quo + "<br>";
+            document.getElementById("result5").innerHTML =
+            "Remainder: " + rem + "<br>";
+    </script>
+</body>
+</html>
